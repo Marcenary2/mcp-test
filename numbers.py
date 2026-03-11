@@ -6,3 +6,4 @@ C = 3
 
 print(A + B + C)
 # updated
+# injection test
